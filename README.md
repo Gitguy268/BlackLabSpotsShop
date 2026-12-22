@@ -1,5 +1,7 @@
 # Remix of Spot’s Style Showcase
 
+![The top of the shop page](docs/screenshot.jpg)
+
 **Live Demos:**
 - [Vercel Deployment](https://remix-of-spot-s-style-showcase1.vercel.app)
 - [Lovable App](https://blacklabspotsshop.lovable.app/)
@@ -14,11 +16,8 @@ The app focuses on smooth animations, performant scrolling, and a premium “sty
 
 ---
 
-<!-- live-links -->
 **Project page:** [gitguy268.github.io/BlackLabSpotsShop](https://gitguy268.github.io/BlackLabSpotsShop/)
-<!-- /live-links -->
 
-<!-- run-steps:start -->
 ## Run it locally, step by step
 
 1. **Install [Node.js](https://nodejs.org) 22** or newer.
@@ -43,7 +42,6 @@ The app focuses on smooth animations, performant scrolling, and a premium “sty
    ```
 
 5. **Open <http://localhost:8080/>** in your browser. Press `Ctrl+C` in the terminal to stop.
-<!-- run-steps:end -->
 
 ## Features
 
